@@ -72,9 +72,23 @@ export default function Footer() {
           <p className="text-gray-500 font-medium">
             &copy; {new Date().getFullYear()} Eco Clean Africa. Premium Facility Management.
           </p>
-          <div className="flex gap-8 text-gray-500 font-medium text-sm">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+          <div className="flex flex-col sm:flex-row items-center gap-6">
+            <div className="flex gap-6 text-gray-500 font-medium text-sm">
+              <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+              <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+            
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-ecoGreen/50 transition-all duration-300 group">
+              <span className="text-gray-500 text-[10px] uppercase tracking-wider">Site by</span>
+              <a 
+                href="https://resourcexity.com" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-gray-300 font-bold tracking-wide group-hover:text-ecoGreen transition-colors duration-300 text-xs"
+              >
+                Resourcexity
+              </a>
+            </div>
           </div>
         </div>
       </div>
