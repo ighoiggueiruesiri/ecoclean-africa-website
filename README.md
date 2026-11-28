@@ -1,16 +1,35 @@
-# React + Vite
+# EcoClean Africa Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The marketing website for **EcoClean African**, an eco-friendly cleaning and fumigation company. Built to turn visitors into enquiries: clear services, proof of work, short video skits and one-tap WhatsApp contact.
 
-Currently, two official plugins are available:
+## Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Hero with call to action
+- About us and why choose us
+- Services
+- Our works, plus a scrolling marquee gallery
+- Video skits with a pop-up video player
+- Contact form
+- **Floating WhatsApp button** on every screen
 
-## React Compiler
+## Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React · Framer Motion · Tailwind CSS v4 · Lucide icons · Vite · Cloudflare (Wrangler)
 
-## Expanding the ESLint configuration
+## Run it locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Deploy
+
+```bash
+npm run build
+npx wrangler deploy
+```
+
+---
+
+Built by [Iruesiri Igho-Iggue](https://github.com/ighoiggueiruesiri) · [Portfolio](https://www.resourcexity.com/portfolio)
